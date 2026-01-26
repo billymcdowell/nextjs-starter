@@ -1,4 +1,4 @@
-import { Home, IceCream } from "lucide-react"
+'use client'
 
 import {
     Sidebar,
@@ -13,23 +13,28 @@ import {
     SidebarMenuItem,
 } from "@/components/ui/sidebar"
 import { UserButton } from "@daveyplate/better-auth-ui"
-
-// Menu items.
-const items = [
-    {
-        title: "Dashboard",
-        url: "/dashboard",
-        icon: Home,
-    }
-]
+import { HouseIcon, IceCreamIcon } from "@phosphor-icons/react"
 
 export function AppSidebar() {
+    // Menu items.
+    const header = {
+        icon: IceCreamIcon,
+        appName: "NextJS Starter",
+    }
+    const items = [
+        {
+            title: "Dashboard",
+            url: "/dashboard",
+            icon: HouseIcon,
+        }
+    ]
+
     return (
         <Sidebar>
             <SidebarHeader className="border-b p-4">
-                <div className="flex items-center gap-2">
-                    <IceCream size={24} />
-                    <span>NextJS Starter</span>
+                <div className="flex items-center h-6 gap-4">
+                    {header.icon && <header.icon className="size-4" />}
+                    {header.appName && <span className="text-sm font-bold text-primary">{header.appName}</span>}
                 </div>
             </SidebarHeader>
             <SidebarContent>

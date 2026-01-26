@@ -17,7 +17,7 @@ import {
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu'
 import { Button } from '@/components/ui/button'
-import { MoreHorizontal } from 'lucide-react'
+import { DotsThreeVerticalIcon } from '@phosphor-icons/react'
 
 interface BreadcrumbItemType {
   label: string
@@ -119,7 +119,7 @@ export function AppBreadcrumbs() {
                         size="sm"
                         className="h-6 w-6 p-0"
                       >
-                        <MoreHorizontal className="size-4" />
+                        <DotsThreeVerticalIcon className="size-4" />
                         <span className="sr-only">More breadcrumbs</span>
                       </Button>
                     </DropdownMenuTrigger>
