@@ -57,7 +57,7 @@ export function AppSidebar() {
                 </SidebarGroup>
             </SidebarContent>
             <SidebarFooter className="p-2 border-t">
-                <UserButton variant="ghost" />
+                <UserButton variant="ghost" size="default"/>
             </SidebarFooter>
         </Sidebar>
     )
