@@ -51,7 +51,10 @@ Before you begin, ensure you have the following installed:
    Create a `.env` file in the root directory with the following variables:
    ```env
    # Database Configuration
+   for local dev with docker use with the var below
    LOCAL_POSTGRES_URL=postgresql://postgres:postgres@localhost:5432/postgres
+
+   for production and staging use neon with the var below
    POSTGRES_URL=your-production-postgres-url-here
 
    # Better Auth Configuration
