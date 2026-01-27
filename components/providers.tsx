@@ -28,7 +28,7 @@ export function Providers({ children }: { children: ReactNode }) {
                     providers: ["google"]
                 }}
                 account={{
-                    basePath: "/account",
+                    basePath: "/",
                     fields: ["name"]
                 }}
                 Link={Link}
